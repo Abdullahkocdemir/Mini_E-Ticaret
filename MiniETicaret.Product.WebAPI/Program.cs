@@ -6,7 +6,7 @@ using MiniETicaret.Product.WebAPI.Models;
 using System.Threading;
 
 var builder = WebApplication.CreateBuilder(args);
-
+////
 builder.Services.AddDbContext<ApplicationDbContext>(opt =>
 {
     opt.UseSqlServer(
