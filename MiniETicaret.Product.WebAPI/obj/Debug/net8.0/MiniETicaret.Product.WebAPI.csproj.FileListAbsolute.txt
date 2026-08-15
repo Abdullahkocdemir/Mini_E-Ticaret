@@ -133,3 +133,4 @@ C:\Users\abdullah\source\repos\Mini_E-Ticaret\MiniETicaret.Product.WebAPI\obj\De
 C:\Users\abdullah\source\repos\Mini_E-Ticaret\MiniETicaret.Product.WebAPI\obj\Debug\net8.0\MiniETicaret.Product.WebAPI.genruntimeconfig.cache
 C:\Users\abdullah\source\repos\Mini_E-Ticaret\MiniETicaret.Product.WebAPI\obj\Debug\net8.0\ref\MiniETicaret.Product.WebAPI.dll
 C:\Users\abdullah\source\repos\Mini_E-Ticaret\MiniETicaret.Product.WebAPI\bin\Debug\net8.0\Bogus.dll
+C:\Users\abdullah\source\repos\Mini_E-Ticaret\MiniETicaret.Product.WebAPI\obj\Debug\net8.0\MiniETicaret.Product.WebAPI.sourcelink.json
